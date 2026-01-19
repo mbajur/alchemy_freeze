@@ -86,7 +86,7 @@ GEM
       alchemy_cms (>= 8.0.0.a, < 9.0)
       devise (~> 4.9)
       flickwerk (~> 0.3.6)
-    alchemy_cms (8.0.2)
+    alchemy_cms (8.0.3)
       actionmailer (>= 7.1, < 8.1)
       actionpack (>= 7.1, < 8.1)
       actionview (>= 7.1, < 8.1)
